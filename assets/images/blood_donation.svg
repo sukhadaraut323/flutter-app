@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M100,180 C150,180 180,140 180,100 C180,60 100,20 100,20 C100,20 20,60 20,100 C20,140 50,180 100,180 Z" fill="#B71C1C"/>
+        <path d="M100,160 C130,160 150,140 150,100 C150,70 100,40 100,40 C100,40 50,70 50,100 C50,140 70,160 100,160 Z" fill="#FFFFFF"/>
+        <path d="M90,120 L110,120 L110,90 L130,90 L130,70 L110,70 L110,40 L90,40 L90,70 L70,70 L70,90 L90,90 Z" fill="#B71C1C"/>
+    </g>
+</svg>
